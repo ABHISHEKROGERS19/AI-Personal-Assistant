@@ -2,6 +2,11 @@
 
 An AI-powered personal assistant built using Python and Flask that helps users interact with AI through a simple web interface.
 
+## 🌐 Live Demo
+
+🚀 **Try the application here:**  
+https://ai-personal-assistant-kcao.onrender.com
+
 ## 🚀 Features
 
 - **Ask Anything:** Ask questions and receive AI-generated responses.
