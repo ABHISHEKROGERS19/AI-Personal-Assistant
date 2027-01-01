@@ -97,10 +97,6 @@ Open your browser and visit:
 
 `http://127.0.0.1:5000`
 
-## 📸 Application Preview
-
-Add screenshots of your application's interface here.
-
 ## 🔮 Future Improvements
 
 - Chat history and conversation management.
